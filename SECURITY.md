@@ -5,7 +5,7 @@
 - La build `release` **solo admite TLS**; `http://` únicamente en `debug` para pruebas locales.
 - Cada herramienta pasa por política (Permitir / Preguntar / Bloquear), permisos de Android y confirmación visible; todo queda en el registro de auditoría de la app.
 - El control de pantalla (accesibilidad) está desactivado salvo que lo actives expresamente. Desactiva las herramientas que no uses.
-- Usa la app contra un gateway en tu LAN o por VPN (ver [SECURITY.md del gateway](https://github.com/ftorres-10cero/agentia-gateway/blob/main/SECURITY.md)).
+- Usa la app contra un gateway en tu LAN o por VPN (ver [SECURITY.md del gateway](https://github.com/ftorres-10cero/hermes-pocket-gateway/blob/main/SECURITY.md)).
 
 ## Informar de una vulnerabilidad
 

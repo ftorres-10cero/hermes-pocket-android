@@ -70,7 +70,7 @@ import java.util.concurrent.atomic.AtomicInteger
 import kotlin.concurrent.thread
 
 /**
- * Pruebas del cliente contra el Gateway REAL (repo `agentia-gateway`) con un Hermes simulado.
+ * Pruebas del cliente contra el Gateway REAL (repo `hermes-pocket-gateway`) con un Hermes simulado.
  * Se omiten si no están las variables de entorno; se lanzan con `scripts/gateway-e2e/run.sh`, que
  * arranca Gateway y Hermes simulado con credenciales de usar y tirar.
  *

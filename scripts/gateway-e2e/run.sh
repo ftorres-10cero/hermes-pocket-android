@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# Levanta el Gateway REAL (repo agentia-gateway) contra un Hermes simulado y ejecuta las pruebas
+# Levanta el Gateway REAL (repo hermes-pocket-gateway) contra un Hermes simulado y ejecuta las pruebas
 # de integración del cliente. No toca el código del Gateway ni usa secretos reales: el token, la clave
 # interna y la base de datos son de usar y tirar y viven solo en este proceso.
 #
 #   scripts/gateway-e2e/run.sh            # ejecuta las pruebas
-#   GATEWAY_REPO=/ruta/a/agentia-gateway scripts/gateway-e2e/run.sh
+#   GATEWAY_REPO=/ruta/a/hermes-pocket-gateway scripts/gateway-e2e/run.sh
 set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 ROOT="$(cd "$HERE/../.." && pwd)"
-GATEWAY_REPO="${GATEWAY_REPO:-$ROOT/../agentia-gateway}"
+GATEWAY_REPO="${GATEWAY_REPO:-$ROOT/../hermes-pocket-gateway}"
 PY="$GATEWAY_REPO/backend/.venv/bin/python"
 [ -x "$PY" ] || { echo "No encuentro $PY (crea el venv del Gateway: ver backend/README.md)"; exit 1; }
 

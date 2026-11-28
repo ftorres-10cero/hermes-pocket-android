@@ -1,17 +1,17 @@
-# agentia-android
+# Hermes Pocket · Android
 
-**App Android para hablar con tu [Hermes Agent](https://github.com/NousResearch/hermes-agent) local desde cualquier sitio: texto, voz, herramientas del móvil y aprobaciones con un toque.**
+**Hermes Pocket** lleva tu agente al bolsillo. **App Android para hablar con tu [Hermes Agent](https://github.com/NousResearch/hermes-agent) local desde cualquier sitio: texto, voz, herramientas del móvil y aprobaciones con un toque.**
 Software libre (Apache-2.0) desarrollado por [10.Cero](https://10cero.es/es/).
 
 Es el cliente de un proyecto de dos piezas:
 
 | Repositorio | Qué es |
 |---|---|
-| **agentia-android** (este) | App Android (Kotlin + Jetpack Compose) |
-| [agentia-gateway](https://github.com/ftorres-10cero/agentia-gateway) | Gateway + servidor MCP que conecta la app con Hermes |
+| **hermes-pocket-android** (este) | App Android (Kotlin + Jetpack Compose) |
+| [hermes-pocket-gateway](https://github.com/ftorres-10cero/hermes-pocket-gateway) | Gateway + servidor MCP que conecta la app con Hermes |
 
 📖 **Artículo con la historia del proyecto:** [Hermes Agent en el bolsillo: app Android conectada a nuestro servidor local](https://www.ftorres.es/ia/hermes-agent-app-android-servidor-local/)
-🛠️ **Cómo montarlo con tu Hermes:** [guía de integración](https://github.com/ftorres-10cero/agentia-gateway/blob/main/docs/INTEGRACION-HERMES.md)
+🛠️ **Cómo montarlo con tu Hermes:** [guía de integración](https://github.com/ftorres-10cero/hermes-pocket-gateway/blob/main/docs/INTEGRACION-HERMES.md)
 
 ## Funciones
 
@@ -35,7 +35,7 @@ echo "sdk.dir=$HOME/Android/Sdk" > local.properties
 
 La build `debug` (`es.agentesia.cliente.debug`) admite `http://` para probar contra un gateway local; la `release` **solo TLS**.
 
-Pruebas contra el gateway real con Hermes simulado: `GATEWAY_REPO=../agentia-gateway scripts/gateway-e2e/run.sh`.
+Pruebas contra el gateway real con Hermes simulado: `GATEWAY_REPO=../hermes-pocket-gateway scripts/gateway-e2e/run.sh`.
 
 ## Módulos
 
@@ -77,27 +77,27 @@ En **10.Cero** desarrollamos [apps móviles](https://10cero.es/es/app-movil-pres
 
 ## English
 
-**Android app to talk to your local [Hermes Agent](https://github.com/NousResearch/hermes-agent) from anywhere: text, voice, phone tools and one-tap approvals.** Free software (Apache-2.0) by [10.Cero](https://10cero.es/en/).
+**Hermes Pocket** puts your agent in your pocket. **Android app to talk to your local [Hermes Agent](https://github.com/NousResearch/hermes-agent) from anywhere: text, voice, phone tools and one-tap approvals.** Free software (Apache-2.0) by [10.Cero](https://10cero.es/en/).
 
-Client half of a two-part project; the server lives in [agentia-gateway](https://github.com/ftorres-10cero/agentia-gateway) ([setup guide](https://github.com/ftorres-10cero/agentia-gateway/blob/main/docs/INTEGRACION-HERMES.md)). Streaming chat, hands-free voice, device tools for the agent (location, camera, apps, accessibility-based screen control) behind per-tool and per-app policies with visible confirmation and audit log, QR pairing with a Keystore-backed ECDSA key, and an idempotent, reconnecting WebSocket protocol. Build with JDK 17 + Android SDK 35 (`./gradlew assembleDebug`).
+Client half of a two-part project; the server lives in [hermes-pocket-gateway](https://github.com/ftorres-10cero/hermes-pocket-gateway) ([setup guide](https://github.com/ftorres-10cero/hermes-pocket-gateway/blob/main/docs/INTEGRACION-HERMES.md)). Streaming chat, hands-free voice, device tools for the agent (location, camera, apps, accessibility-based screen control) behind per-tool and per-app policies with visible confirmation and audit log, QR pairing with a Keystore-backed ECDSA key, and an idempotent, reconnecting WebSocket protocol. Build with JDK 17 + Android SDK 35 (`./gradlew assembleDebug`).
 
 Need a custom app? 10.Cero builds [mobile apps](https://10cero.es/en/prestashop-mobile-app/), [custom web applications](https://10cero.es/en/custom-web-applications/) and [AI assistant integrations](https://10cero.es/en/prestashop-development/prestashop-store-ai-assistants-bots/). [Get in touch](https://10cero.es/en/contact/).
 Built on **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** by [Nous Research](https://nousresearch.com) (MIT; [docs](https://hermes-agent.nousresearch.com/docs)). This code does not bundle or modify Hermes; it talks to its API. Independent project, not affiliated with or endorsed by Nous Research.
 
-# agentia-android
+# hermes-pocket-android
 
-**App Android para hablar con tu [Hermes Agent](https://github.com/NousResearch/hermes-agent) local desde cualquier sitio: texto, voz, herramientas del móvil y aprobaciones con un toque.**
+**Hermes Pocket** lleva tu agente al bolsillo. **App Android para hablar con tu [Hermes Agent](https://github.com/NousResearch/hermes-agent) local desde cualquier sitio: texto, voz, herramientas del móvil y aprobaciones con un toque.**
 Software libre (Apache-2.0) desarrollado por [10.Cero](https://10cero.es/es/).
 
 Es el cliente de un proyecto de dos piezas:
 
 | Repositorio | Qué es |
 |---|---|
-| **agentia-android** (este) | App Android (Kotlin + Jetpack Compose) |
-| [agentia-gateway](https://github.com/ftorres-10cero/agentia-gateway) | Gateway + servidor MCP que conecta la app con Hermes |
+| **hermes-pocket-android** (este) | App Android (Kotlin + Jetpack Compose) |
+| [hermes-pocket-gateway](https://github.com/ftorres-10cero/hermes-pocket-gateway) | Gateway + servidor MCP que conecta la app con Hermes |
 
 📖 **Artículo con la historia del proyecto:** [Hermes Agent en el bolsillo: app Android conectada a nuestro servidor local](https://www.ftorres.es/ia/hermes-agent-app-android-servidor-local/)
-🛠️ **Cómo montarlo con tu Hermes:** [guía de integración](https://github.com/ftorres-10cero/agentia-gateway/blob/main/docs/INTEGRACION-HERMES.md)
+🛠️ **Cómo montarlo con tu Hermes:** [guía de integración](https://github.com/ftorres-10cero/hermes-pocket-gateway/blob/main/docs/INTEGRACION-HERMES.md)
 
 ## Funciones
 
@@ -121,7 +121,7 @@ echo "sdk.dir=$HOME/Android/Sdk" > local.properties
 
 La build `debug` (`es.agentesia.cliente.debug`) admite `http://` para probar contra un gateway local; la `release` **solo TLS**.
 
-Pruebas contra el gateway real con Hermes simulado: `GATEWAY_REPO=../agentia-gateway scripts/gateway-e2e/run.sh`.
+Pruebas contra el gateway real con Hermes simulado: `GATEWAY_REPO=../hermes-pocket-gateway scripts/gateway-e2e/run.sh`.
 
 ## Módulos
 
@@ -163,8 +163,8 @@ En **10.Cero** desarrollamos [apps móviles](https://10cero.es/es/app-movil-pres
 
 ## English
 
-**Android app to talk to your local [Hermes Agent](https://github.com/NousResearch/hermes-agent) from anywhere: text, voice, phone tools and one-tap approvals.** Free software (Apache-2.0) by [10.Cero](https://10cero.es/en/).
+**Hermes Pocket** puts your agent in your pocket. **Android app to talk to your local [Hermes Agent](https://github.com/NousResearch/hermes-agent) from anywhere: text, voice, phone tools and one-tap approvals.** Free software (Apache-2.0) by [10.Cero](https://10cero.es/en/).
 
-Client half of a two-part project; the server lives in [agentia-gateway](https://github.com/ftorres-10cero/agentia-gateway) ([setup guide](https://github.com/ftorres-10cero/agentia-gateway/blob/main/docs/INTEGRACION-HERMES.md)). Streaming chat, hands-free voice, device tools for the agent (location, camera, apps, accessibility-based screen control) behind per-tool and per-app policies with visible confirmation and audit log, QR pairing with a Keystore-backed ECDSA key, and an idempotent, reconnecting WebSocket protocol. Build with JDK 17 + Android SDK 35 (`./gradlew assembleDebug`).
+Client half of a two-part project; the server lives in [hermes-pocket-gateway](https://github.com/ftorres-10cero/hermes-pocket-gateway) ([setup guide](https://github.com/ftorres-10cero/hermes-pocket-gateway/blob/main/docs/INTEGRACION-HERMES.md)). Streaming chat, hands-free voice, device tools for the agent (location, camera, apps, accessibility-based screen control) behind per-tool and per-app policies with visible confirmation and audit log, QR pairing with a Keystore-backed ECDSA key, and an idempotent, reconnecting WebSocket protocol. Build with JDK 17 + Android SDK 35 (`./gradlew assembleDebug`).
 
 Need a custom app? 10.Cero builds [mobile apps](https://10cero.es/en/prestashop-mobile-app/), [custom web applications](https://10cero.es/en/custom-web-applications/) and [AI assistant integrations](https://10cero.es/en/prestashop-development/prestashop-store-ai-assistants-bots/). [Get in touch](https://10cero.es/en/contact/).
