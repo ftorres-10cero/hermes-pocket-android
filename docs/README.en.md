@@ -20,4 +20,4 @@ The numbered documents in this folder are the part of Hermes Pocket's design spe
 | **39** | **Client protocol v1: the contract between app and gateway** |
 | 41 | Linux client (design notes) |
 
-Any browser translator renders them well. Built by [10.Cero](https://10cero.es/en/).
+Any browser translator renders them well. Built by [10.Cero](https://10cero.es/en/custom-web-applications/).

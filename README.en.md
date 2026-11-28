@@ -3,7 +3,7 @@
 [Español](README.md) · **English**
 
 **Hermes Pocket** puts your agent in your pocket. **Android app to talk to your local [Hermes Agent](https://github.com/NousResearch/hermes-agent) from anywhere: text, voice, phone tools and one-tap approvals.**
-Free software (Apache-2.0) built by [10.Cero](https://10cero.es/en/).
+Free software (Apache-2.0) built by [10.Cero](https://10cero.es/en/custom-web-applications/).
 
 This is the client half of a two-part project:
 
@@ -63,7 +63,7 @@ Built on **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** by [No
 
 ## Licence
 
-[Apache License 2.0](LICENSE). © 2026 [10.Cero](https://10cero.es/en/).
+[Apache License 2.0](LICENSE). © 2026 [10.Cero](https://10cero.es/en/custom-web-applications/).
 
 ## Need a custom app?
 
