@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Charla de voz fuera de la app: servicio en primer plano con micrófono y burbuja flotante. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <!-- Avisos con la app cerrada (documentacion/39 §9): conexión propia con el Gateway en primer plano. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <application
+        android:name=".AgentApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:localeConfig="@xml/locales_config"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Agente">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Respuestas «Permitir / Cancelar» desde la notificación de confirmación. -->
+        <!-- Botones de las peticiones de permiso del agente (documentacion/39 §10). -->
+        <receiver
+            android:name=".ApprovalReceiver"
+            android:exported="false" />
+        <receiver
+            android:name=".InteractionReceiver"
+            android:exported="false" />
+
+        <!-- Mantiene la charla de voz activa al cambiar de app (notificación y burbuja con «Parar»). -->
+        <service
+            android:name=".VoiceChatService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+
+        <!-- Avisos con la app cerrada (documentacion/39 §9): canal de avisos del propio Gateway. -->
+        <service
+            android:name=".PushListenerService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Conexión persistente con el servidor de avisos propio del usuario para recibir las respuestas y avisos de su agente con la app cerrada (sin Google Play Services)." />
+        </service>
+
+        <receiver
+            android:name=".PushBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <!-- Ficheros bajados de la conversación (documentacion/39 §11) en Android 8-9, para abrirlos con otra app. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.ficheros"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>

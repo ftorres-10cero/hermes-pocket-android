@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_unavailable">Reconocimiento de voz no disponible en este dispositivo</string>
+    <string name="voice_mic_busy">La grabadora está usando el micrófono; párala para hablar</string>
+    <string name="voice_err_permission">Falta el permiso de micrófono</string>
+    <string name="voice_err_network">Error de red en el reconocimiento de voz</string>
+    <string name="voice_err_audio">Error de audio</string>
+    <string name="voice_err_busy">El reconocedor de voz está ocupado</string>
+    <string name="voice_err_other">Error de reconocimiento de voz (%1$d)</string>
+</resources>

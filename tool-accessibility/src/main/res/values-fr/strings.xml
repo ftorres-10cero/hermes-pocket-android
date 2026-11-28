@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ctl_channel">Contrôle d’autres applis</string>
+    <string name="ctl_channel_desc">Avis pendant que l’agent lit ou touche d’autres applis</string>
+    <string name="ctl_title">%1$s contrôle le téléphone</string>
+    <string name="ctl_text">Dernière action dans %1$s. Touche Arrêter pour l’empêcher.</string>
+    <string name="ctl_stop">Arrêter</string>
+    <string name="accessibility_label">Agente IA : contrôler les applis</string>
+    <string name="accessibility_description">Permet à l\'agent de lire l\'écran et de toucher ou d\'écrire dans les applis que tu autorises dans Réglages › Applications d\'Agente IA. Il n\'agit que quand tu le demandes et avec « Autoriser le contrôle d\'autres applis » activé. Il ne lit jamais les champs de mot de passe. Tu peux l\'arrêter depuis sa notification.</string>
+</resources>

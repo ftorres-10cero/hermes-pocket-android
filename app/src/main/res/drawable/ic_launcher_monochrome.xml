@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Versión de un solo color para iconos temáticos -->
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M40,31H68A10,10 0 0 1 78,41V55A10,10 0 0 1 68,65H56L42,77V65H40A10,10 0 0 1 30,55V41A10,10 0 0 1 40,31ZM38,46A2,2 0 0 1 42,46V50A2,2 0 0 1 38,50ZM45,41A2,2 0 0 1 49,41V55A2,2 0 0 1 45,55ZM52,37A2,2 0 0 1 56,37V59A2,2 0 0 1 52,59ZM59,42A2,2 0 0 1 63,42V54A2,2 0 0 1 59,54ZM66,46A2,2 0 0 1 70,46V50A2,2 0 0 1 66,50Z" />
+</vector>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ctl_channel">Controlling other apps</string>
+    <string name="ctl_channel_desc">Notice while the agent reads or taps other apps</string>
+    <string name="ctl_title">%1$s is controlling the phone</string>
+    <string name="ctl_text">Last action in %1$s. Tap Stop to prevent it.</string>
+    <string name="ctl_stop">Stop</string>
+    <string name="accessibility_label">Agente IA: control apps</string>
+    <string name="accessibility_description">Lets the agent read the screen and tap or type in the apps you allow in Agente IA Settings › Apps. It only acts when you ask and with “Allow controlling other apps” turned on. It never reads password fields. You can stop it from its notification.</string>
+</resources>

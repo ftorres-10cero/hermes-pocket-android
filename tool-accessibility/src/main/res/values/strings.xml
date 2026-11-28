@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_label">Agente IA: controlar apps</string>
+    <string name="accessibility_description">Permite que el agente lea la pantalla y toque o escriba en las apps que tú permitas en Ajustes › Aplicaciones de Agente IA. Solo actúa cuando se lo pides y con «Permitir controlar otras apps» activado. Nunca lee campos de contraseña. Puedes pararlo desde su notificación.</string>
+    <string name="ctl_channel">Control de otras apps</string>
+    <string name="ctl_channel_desc">Aviso mientras el agente lee o toca otras apps</string>
+    <string name="ctl_title">%1$s está controlando el móvil</string>
+    <string name="ctl_text">Última acción en %1$s. Toca Parar para impedirlo.</string>
+    <string name="ctl_stop">Parar</string>
+</resources>

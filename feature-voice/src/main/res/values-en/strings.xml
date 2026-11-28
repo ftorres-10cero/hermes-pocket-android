@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_unavailable">Speech recognition isn’t available on this device</string>
+    <string name="voice_mic_busy">The recorder is using the microphone; stop it to talk</string>
+    <string name="voice_err_permission">Microphone permission is missing</string>
+    <string name="voice_err_network">Network error in speech recognition</string>
+    <string name="voice_err_audio">Audio error</string>
+    <string name="voice_err_busy">The speech recognizer is busy</string>
+    <string name="voice_err_other">Speech recognition error (%1$d)</string>
+</resources>

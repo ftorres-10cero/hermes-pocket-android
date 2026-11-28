@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cam_video">Vidéo de %1$d s</string>
+    <string name="cam_photo">Photo</string>
+    <string name="cam_taking">Prise de la photo…</string>
+    <string name="cam_stop">Arrêter</string>
+    <string name="cam_recording">● Enregistrement %1$ds / %2$ds</string>
+    <string name="cam_no_sound"> (sans son)</string>
+    <string name="cam_opening">Ouverture de l’appareil photo…</string>
+    <string name="cam_cancel">Annuler</string>
+</resources>

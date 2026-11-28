@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_unavailable">Reconnaissance vocale indisponible sur cet appareil</string>
+    <string name="voice_mic_busy">L’enregistreur utilise le micro ; arrête-le pour parler</string>
+    <string name="voice_err_permission">L’autorisation du micro manque</string>
+    <string name="voice_err_network">Erreur réseau de la reconnaissance vocale</string>
+    <string name="voice_err_audio">Erreur audio</string>
+    <string name="voice_err_busy">Le moteur de reconnaissance vocale est occupé</string>
+    <string name="voice_err_other">Erreur de reconnaissance vocale (%1$d)</string>
+</resources>

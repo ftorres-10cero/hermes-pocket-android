@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Descargas de la conversación en Android 8-9 (sin MediaStore.Downloads): FileTransfer las comparte con FileProvider. -->
+<paths>
+    <external-files-path name="descargas" path="Download/AgenteIA/" />
+</paths>
